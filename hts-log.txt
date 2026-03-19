@@ -1,0 +1,32 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 19 Mar 2026 21:43:11 at https://thjyj.us/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://thjyj.us/ -O1 "C:\My Web Sites\new file" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/code.jquery.com/jquery-1.12.0.min.js (from https://thjyj.us/)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/apple/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/mac/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/mac/image_small.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/ipad/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/ipad/image_small.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/iphone/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/iphone/image_small.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/watch/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/watch/image_small.svg (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/tv/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/tv/image_small.svg (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/music/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/music/image_small.svg (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/support/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/links/support/image_small.svg (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/search/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/search/image_small.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/bag/image_large.html (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/bag/image_small.svg (from https://thjyj.us/Base.css)
+21:43:24	Error: 	"Not Found" (404) at link https://thjyj.us/globalnav/search/icon_reset_small.html (from https://thjyj.us/Base.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 13 seconds : 35 links scanned, 12 files written (1170739 bytes overall) [690472 bytes received at 53113 bytes/sec], 604489 bytes transferred using HTTP compression in 7 files, ratio 17%, 5.8 requests per connection
+(21 errors, 0 warnings, 0 messages)
